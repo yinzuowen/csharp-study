@@ -28,6 +28,13 @@ Console.WriteLine($"min={result.min}, max={result.max}");
 var (min, max) = MinMax(list);
 Console.WriteLine($"min={min}, max={max}");
 
+// ---------- 元组 ==：按位置逐个比较，不看成员名 ----------
+var named = (X: 1, Y: 2);
+var other = (A: 1, B: 2);
+Console.WriteLine($"named == other: {named == other}");          // True：名字不同，值相同
+// named == ("1", 2)                                             // ❌ CS0019：int 和 string 不能用 == 比较
+Console.WriteLine($"named == ('1', 2): {named == ('1', 2)}");    // False！char '1' 隐式转成 int 49
+
 // 交换两个变量，不需要临时变量
 int a = 1, b = 2;
 (a, b) = (b, a);

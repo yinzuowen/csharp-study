@@ -2,7 +2,7 @@
 
 > 本章练习：
 > - 数组与 LINQ 方法语法：[06-arrays-linq.cs](../basics/06-arrays-linq.cs)
-> - 常用集合：[16-dictionary](../advanced/16-dictionary.cs)、[16-hashset](../advanced/16-hashset.cs)、[16-sorted-dictionary](../advanced/16-sorted-dictionary.cs)、[16-linkedlist](../advanced/16-linkedlist.cs)、[16-queue](../advanced/16-queue.cs)、[16-stack](../advanced/16-stack.cs)
+> - 常用集合：[16-dictionary](../advanced/16-dictionary.cs)、[16-hashset](../advanced/16-hashset.cs)、[16-sorted-dictionary](../advanced/16-sorted-dictionary.cs)、[16-linkedlist](../advanced/16-linkedlist.cs)、[16-queue](../advanced/16-queue.cs)、[16-stack](../advanced/16-stack.cs)、[16-hashtable](../advanced/16-hashtable.cs)
 > - LINQ 查询语法：[15-linq-where](../advanced/15-linq-where.cs)、[15-linq-where-multiple](../advanced/15-linq-where-multiple.cs)、[15-linq-compound-from](../advanced/15-linq-compound-from.cs)、[15-linq-cross-join](../advanced/15-linq-cross-join.cs)、[15-linq-select-anonymous](../advanced/15-linq-select-anonymous.cs)、[15-linq-select-method-call](../advanced/15-linq-select-method-call.cs)、[15-linq-orderby](../advanced/15-linq-orderby.cs)、[15-linq-group-by](../advanced/15-linq-group-by.cs)、[15-linq-group-into](../advanced/15-linq-group-into.cs)、[15-linq-inner-join](../advanced/15-linq-inner-join.cs)、[15-linq-group-join](../advanced/15-linq-group-join.cs)、[15-linq-left-join](../advanced/15-linq-left-join.cs)、[15-linq-let](../advanced/15-linq-let.cs)、[15-linq-distinct](../advanced/15-linq-distinct.cs)
 
 > 写代码时你会遇到这些问题：

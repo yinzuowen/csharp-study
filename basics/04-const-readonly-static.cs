@@ -23,7 +23,8 @@ Console.WriteLine($"@class = {@class}");
 // 类名叫 MyMath 而不是 Math，避免盖住 System.Math
 class MyMath
 {
-    // const 只能是内置类型或 string，object 不能用 const
+    // const 只能是数字、bool、char、string、enum；值在编译时写死到用到它的地方
+    // const object o = 123;   ❌ CS0134：装箱发生在运行时，object 等引用类型的 const 只能是 null
     public const double PI = 3.1415926;
     public const char Cr = '\r';
     public const string Hello = "hello";

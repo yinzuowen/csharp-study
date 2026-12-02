@@ -1,6 +1,6 @@
 # 第 2 章 值类型与引用类型 🟢
 
-> 本章练习：[08-struct-boxing.cs](../basics/08-struct-boxing.cs)、[12-clone-shallow-deep.cs](../basics/12-clone-shallow-deep.cs)、[13-reference-passing.cs](../basics/13-reference-passing.cs)、[14-method-parameters.cs](../basics/14-method-parameters.cs)
+> 本章练习：[08-struct-boxing.cs](../basics/08-struct-boxing.cs)、[12-clone-shallow-deep.cs](../basics/12-clone-shallow-deep.cs)、[13-reference-passing.cs](../basics/13-reference-passing.cs)、[14-method-parameters.cs](../basics/14-method-parameters.cs)、[33-readonly-struct-members.cs](../basics/33-readonly-struct-members.cs)
 
 > 写代码时你会遇到这些问题：
 > 把一个对象传进方法，方法里改了，外面有时候跟着变、有时候不变；复制了一份对象，改副本却把原对象也改了；`list[0].X = 5` 编译报错；Java 里 `==` 比较字符串是错的，C# 里却是对的；`ref`、`out`、`in` 三个关键字分不清。

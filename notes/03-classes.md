@@ -1,6 +1,6 @@
 # 第 3 章 类与对象 🟢
 
-> 本章练习：[09-class-members.cs](../basics/09-class-members.cs)、[10-constructor-finalizer.cs](../basics/10-constructor-finalizer.cs)、[11-operator-overloading.cs](../basics/11-operator-overloading.cs)、[15-extension-methods.cs](../basics/15-extension-methods.cs)、[17-properties.cs](../basics/17-properties.cs)、[18-required-init.cs](../basics/18-required-init.cs)
+> 本章练习：[09-class-members.cs](../basics/09-class-members.cs)、[10-constructor-finalizer.cs](../basics/10-constructor-finalizer.cs)、[11-operator-overloading.cs](../basics/11-operator-overloading.cs)、[15-extension-methods.cs](../basics/15-extension-methods.cs)、[17-properties.cs](../basics/17-properties.cs)、[18-required-init.cs](../basics/18-required-init.cs)、[34-primary-constructors.cs](../basics/34-primary-constructors.cs)
 
 > 从 Java 过来写 C# 的类，你会遇到这些问题：
 > 为什么 C# 代码里看不到 `getName()` / `setName()`；`{ get; } = DateTime.Now` 和 `=> DateTime.Now` 看着差不多，结果却不一样；不写访问修饰符默认是什么；构造函数怎么调用另一个构造函数、怎么调父类构造函数；`~ClassName()` 是不是像 C++ 的析构函数；怎么给 `string` 这种不能改的类"加"一个方法；`required`、`init` 是干什么的。

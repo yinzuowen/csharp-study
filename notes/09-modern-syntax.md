@@ -1,6 +1,6 @@
 # 第 9 章 现代 C# 语法 🟢
 
-> 本章练习：[24-tuples.cs](../basics/24-tuples.cs)
+> 本章练习：[24-tuples.cs](../basics/24-tuples.cs)、[31-records.cs](../basics/31-records.cs)、[32-strings.cs](../basics/32-strings.cs)、[35-switch-expressions.cs](../basics/35-switch-expressions.cs)
 
 > 写代码时你会遇到这些问题：
 > 一个方法想返回两个值，难道要专门写个类？DTO 类写了一堆属性，还要手写 `Equals`、`GetHashCode`、`ToString`；一长串 `if (x is A) ... else if` 判断类型和字段；编译器一直报 `CS8602`、`CS8618` 黄色警告，不知道怎么消；别人代码里的 `""" ... """`、`#:package`、`namespace Xxx;` 看不懂。
