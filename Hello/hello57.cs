@@ -31,6 +31,17 @@ namespace HelloWorld
             Console.WriteLine($"@age: {@age}, @ushort: {@ushort}");
 
             Console.WriteLine($"name: {hashtable["name"]}, age: {hashtable["age"]}");
+
+            int x = 1, y = 2;
+            Swap(ref x, ref y);
+            Console.WriteLine($"After Swap: x={x}, y={y}");
+        }
+
+        static void Swap<T>(ref T x, ref T y)
+        {
+            Console.WriteLine($"Swap Before: x={x}, y={y}");
+            (x, y) = (y, x);
+            Console.WriteLine($"Swap After: x={x}, y={y}");
         }
 
         static void DoSomething(string name)

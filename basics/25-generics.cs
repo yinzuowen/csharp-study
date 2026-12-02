@@ -52,6 +52,13 @@ repo.Create(20);
 Console.WriteLine($"Find(20): {repo.Find(20)?.Id}");
 Console.WriteLine($"Find(99): {repo.Find(99)?.Id ?? -1}");
 // var repo2 = new Repo<int>();   // ❌ int 不是 class，也没实现 IEntity
+// ---------- unmanaged：值类型，而且所有字段（任何层级的嵌套）都是值类型 ----------
+var unmanagedBox1 = new UnmanagedBox<int>();       // ✅ 内置数值类型
+var unmanagedBox2 = new UnmanagedBox<Pos>();       // ✅ struct，字段全是值类型
+// new UnmanagedBox<UserEntity>();                 // ❌ CS8377：class 是引用类型
+// new UnmanagedBox<Named>();                      // ❌ CS8377：struct 里有 string（引用类型）
+// new UnmanagedBox<Outer>();                      // ❌ CS8377：Outer 没直接放 string，但嵌套的 Named 里有
+Console.WriteLine($"SizeOf<Pos> = {System.Runtime.CompilerServices.Unsafe.SizeOf<Pos>()}");   // 纯数据，大小固定：int 4 + 对齐填充 4 + double 8 = 16
 
 static bool OnDelete(UserEntity entity)
 {
@@ -102,6 +109,15 @@ class UserEntity : IEntity
 class Box<T> where T : struct
 {
 }
+
+// unmanaged = 不受 GC 管理：里面没有任何引用，可以取指针、sizeof、按字节复制、传给 C/C++
+class UnmanagedBox<T> where T : unmanaged
+{
+}
+
+record struct Pos(int X, double Y);
+record struct Named(string Name);
+record struct Outer(Pos P, Named N);
 
 // 多个约束组合：主约束（class/struct/基类）放第一个，接口在中间，new() 放最后
 class Repo<T> where T : class, IEntity, new()
