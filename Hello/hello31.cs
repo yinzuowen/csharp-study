@@ -12,7 +12,8 @@ namespace HelloWorld
     {
         static void Main(string[] args)
         {
-            var obj1 = Tuple.Create(1, 2, 3);
+            // 元组类型 Tuple<T1, T2, ...>，最多支持 8 个元素
+            var obj1 = Tuple.Create(1, 2, 3, 4, 5, 6, 7, 8);
             Console.WriteLine(obj1);
 
             var obj2 = Tuple.Create("Owen", 38);

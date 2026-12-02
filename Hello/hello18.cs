@@ -12,8 +12,8 @@ namespace HelloWorld
     {
         static void Main(string[] args)
         {
-            // CalculateDelegate calculateDelegate = Add;
-            CalculateDelegate calculateDelegate = new CalculateDelegate(Add);
+            // CalculateDelegate calculateDelegate = new CalculateDelegate(Add);
+            CalculateDelegate calculateDelegate = Add;
             calculateDelegate += Sub;
             calculateDelegate.Invoke(2, 3);
         }
