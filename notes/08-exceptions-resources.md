@@ -1,6 +1,6 @@
 # 第 8 章 异常与资源释放 🟢
 
-> 本章练习：[19-custom-exception.cs](../basics/19-custom-exception.cs)
+> 本章练习：[19-custom-exception.cs](../basics/19-custom-exception.cs)、[36-using-scope.cs](../basics/36-using-scope.cs)
 
 > 写代码时你会遇到这些问题：
 > 方法里读文件，编译器居然不要求写 `throws` 也不要求 `try/catch`；日志里的异常堆栈只到 `catch` 那一行，真正出错的位置找不到了；`int.Parse` 遇到用户乱输就抛异常，到处 `try/catch` 又慢又难看；文件、数据库连接用完忘了关；Java 的 try-with-resources 在 C# 里怎么写。
@@ -483,7 +483,7 @@ catch: boom
 
 Java 1.6 里要自己写 `finally { if (r != null) r.close(); }`，C# 的 `using` 把这些都包办了。
 
-**日常优先用 `using var` 声明**，少一层缩进。需要提前释放（比如文件写完要马上再读）时用带大括号的 `using` 语句控制范围。
+**日常优先用 `using var` 声明**，少一层缩进。需要提前释放（比如文件写完要马上再读）时用带大括号的 `using` 语句控制范围（[36-using-scope.cs](../basics/36-using-scope.cs)：`StreamWriter` 没 Dispose 前数据还在缓冲区，马上读会读到空）。
 
 ### 10.3 释放后再用
 

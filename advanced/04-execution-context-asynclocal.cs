@@ -33,9 +33,9 @@ namespace HelloWorld
             // 暂停流动 → 读不到
             ExecutionContext.SuppressFlow();
             ThreadPool.QueueUserWorkItem(_ => { Show("SuppressFlow"); done.Signal(); });
-            ExecutionContext.RestoreFlow();
 
             // 恢复流动 → 又能读到
+            ExecutionContext.RestoreFlow();
             ThreadPool.QueueUserWorkItem(_ => { Show("RestoreFlow"); done.Signal(); });
 
             done.Wait();                                 // 用 CountdownEvent 等，比 Thread.Sleep 可靠
