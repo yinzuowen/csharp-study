@@ -27,11 +27,17 @@ namespace HelloWorld
         {
             lock (locker)
             {
+                Console.Write($"正在取款 {money} 元，");
+
                 if (person.Balance >= money)
                 {
                     Thread.Sleep(500);
-                    Console.WriteLine($"成功取出 {money} 元");
+                    Console.WriteLine($"成功取出");
                     person.Balance -= money;
+                }
+                else
+                {
+                    Console.WriteLine("余额不足");
                 }
             }
         }

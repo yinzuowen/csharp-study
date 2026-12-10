@@ -24,14 +24,20 @@ namespace HelloWorld
             Console.WriteLine($"余额：{person.Balance}");
         }
 
-        [MethodImplAttribute(MethodImplOptions.Synchronized)]
+        [MethodImpl(MethodImplOptions.Synchronized)]     // 特性名后缀 Attribute 可以省略
         static void Withdraw(int money)
         {
+            Console.Write($"正在取款 {money} 元，");
+
             if (person.Balance >= money)
             {
                 Thread.Sleep(500);
-                Console.WriteLine($"成功取出 {money} 元");
+                Console.WriteLine("成功取出");
                 person.Balance -= money;
+            }
+            else
+            {
+                Console.WriteLine("余额不足");
             }
         }
     }
