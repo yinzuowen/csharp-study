@@ -1,4 +1,11 @@
 // 主题：ManualResetEvent —— Set() 后门一直开着，所有等待的线程都放行，直到 Reset()
+//
+// ManualResetEvent 包装的是操作系统内核事件（继承 WaitHandle），每次等待都要切到内核态，开销较大。
+// 同一进程内的线程通知一般用更轻量的 ManualResetEventSlim，两者的详细对比见 12-manual-reset-event-slim.cs。
+// 只有这些场景才需要 ManualResetEvent：
+//   - 跨进程通知（用父类 EventWaitHandle 起名字）
+//   - 和其他 WaitHandle 一起 WaitHandle.WaitAll / WaitAny（见 04-manual-reset-event.cs）
+//   - 配合 ThreadPool.RegisterWaitForSingleObject
 
 namespace HelloWorld
 {
